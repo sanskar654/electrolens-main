@@ -1,0 +1,24 @@
+Analyzing 2 items...                                            
+
+warning - Unused import: 'package:flutter/material.dart' - lib\models\quiz_model.dart:1:8 - unused_import
+warning - Unused import: 'dart:math' - lib\screens\quiz_screen.dart:1:8 - unused_import
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:43:33 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:44:40 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:45:38 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:47:35 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:48:38 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:49:38 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:51:33 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:52:40 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:53:38 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\quiz_screen.dart:124:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\quiz_screen.dart:131:76 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\quiz_screen.dart:162:33 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:164:22 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\quiz_screen.dart:165:28 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\quiz_screen.dart:175:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\quiz_screen.dart:219:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\quiz_screen.dart:346:102 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\quiz_screen.dart:351:104 - deprecated_member_use
+
+20 issues found. (ran in 18.0s)
